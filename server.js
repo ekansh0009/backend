@@ -119,3 +119,6 @@ app.get("/get-offer", (req, res) => {
 });
 
 app.listen(process.env.PORT, () => console.log("Server running"));
+app.get("/", (req, res) => {
+  res.send("🔥 AI Companion Backend Live");
+});
